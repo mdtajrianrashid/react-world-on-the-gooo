@@ -1,7 +1,7 @@
 ---
-# Programming Hero Countries API
+# Countries API
 
-A simple project demonstrating the usage of the Programming Hero Countries API endpoints.
+A simple project demonstrating the usage of Countries API endpoints.
 Provides information about all countries, specific country by code or name, or by language.
 ---
 
@@ -24,7 +24,7 @@ Provides information about all countries, specific country by code or name, or b
 
 ## APIs Used
 
-These are the Programming Hero APIs this project interacts with:
+These are the APIs this project interacts with:
 
 | Endpoint               | Purpose                                                              |
 | ---------------------- | -------------------------------------------------------------------- |
